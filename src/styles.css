@@ -1,0 +1,46 @@
+:root { font-family: "Segoe UI", Arial, sans-serif; color: #1d3137; background: #f5f8f8; font-synthesis: none }
+* { box-sizing: border-box }
+body { margin: 0 }
+header { background: #163b40; color: white }
+.marca, main { max-width: 1000px; margin: auto; padding: 0 24px }
+.marca { height: 68px; display: flex; align-items: center; gap: 12px; font-weight: 650; font-size: 19px }
+.marca span { display: grid; place-items: center; width: 32px; height: 32px; background: #caebce; color: #163b40; border-radius: 8px }
+main { padding-bottom: 40px }
+.cabecalho,.filtros,.acoes { display: flex; align-items: center; gap: 12px; flex-wrap: wrap }
+.cabecalho,.filtros { justify-content: space-between }
+.cabecalho { margin: 46px 0 24px }
+h1,h2,p { margin-top: 0 }
+h1 { font-size: clamp(32px,5vw,46px); letter-spacing: -.045em; margin: 0 }
+h2 { font-size: 24px }
+button,input { font: inherit; border-radius: 7px }
+button { cursor: pointer; background: #17645a; color: white; border: 1px solid transparent; padding: 9px 15px; font-weight: 600 }
+button:hover { filter: brightness(.93) }
+button:disabled { opacity: .55; cursor: wait }
+.secundario { background: white; border-color: #c6d3d1; color: #254d49 }
+.link { color: #195c51; background: transparent; text-decoration: underline; text-underline-offset: 3px }
+.perigo { background: #933836 }
+.painel { background: white; border: 1px solid #d5dfdd; border-radius: 14px; overflow: hidden }
+.filtros,.formulario,.ficha { padding: 24px }
+.filtros { align-items: end }
+.formulario,.ficha { max-width: 620px }
+.formulario label { margin-bottom: 18px }
+label,dt { display: block; font-size: 14px; font-weight: 650 }
+input { display: block; width: 100%; margin-top: 7px; padding: 10px 12px; border: 1px solid #9fb3b0; color: inherit; font-weight: normal }
+:focus-visible { outline: 3px solid #328c80; outline-offset: 2px }
+.rolagem { overflow: auto }
+table { width: 100%; border-collapse: collapse; text-align: left }
+td,th { padding: 12px 22px; border-top: 1px solid #e2e8e7 }
+th { background: #f1f6f5; font-size: 14px }
+td:last-child { text-align: right }
+td, dd, h2 { overflow-wrap: anywhere }
+dd { margin: 4px 0 16px }
+.aviso,.erro,.vazio { padding: 14px 24px }
+.aviso { background: #deefe7 }
+.erro { background: #ffede9; color: #82362d }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+@media (max-width: 560px) {
+  main,.marca { padding-left: 16px; padding-right: 16px }
+  td,th { padding: 10px }
+  .filtros label { width: 100% }
+  .cabecalho { margin-top: 28px }
+}
